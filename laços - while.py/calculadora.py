@@ -1,3 +1,12 @@
+def saudação ()
+
+
+
+
+
+
+
+
 opção = -1
 
 while opção != 0 :
